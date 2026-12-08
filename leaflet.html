@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leaflet · Hushful</title>
+<meta name="description" content="A one-page leaflet about Hushful to print and give to patients.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+/* One page, made for paper: ink on white whatever the screen's theme. */
+.sheet { background: #fff; color: #1b1b1b; }
+.sheet a { color: #1b1b1b; }
+.sheet h1 { font-size: 34px; margin-top: 20px; }
+.sheet li { margin-bottom: 6px; }
+.qr { display: flex; align-items: center; gap: 20px; margin: 24px 0; }
+.qr img { width: 150px; height: 150px; flex: none; }
+.qr p { margin: 0; font-size: 19px; }
+.write-in { border-bottom: 1px solid #1b1b1b; display: inline-block; min-width: 60%; }
+.small { font-size: 14px; color: #5e6266; }
+.noprint .button { border: 0; font: inherit; font-weight: 600; cursor: pointer; padding: 8px 18px; margin-left: 8px; }
+@media print {
+  @page { margin: 16mm; }
+  body { background: #fff; padding: 0; font-size: 13pt; }
+  header, footer, .noprint { display: none; }
+  main.sheet { border: none; padding: 0; margin: 0; max-width: none; }
+}
+</style>
+</head>
+<body>
+<header><a class="brand" href="./"><picture><source srcset="logo-on-dark.svg" media="(prefers-color-scheme: dark)"><img src="logo.svg" alt="Hushful" height="28"></picture></a></header>
+<p class="noprint muted" style="max-width:680px;margin:16px auto 0;">For clinics: print this page and give it to patients. <button class="button" onclick="print()">Print</button></p>
+<main class="sheet">
+<img src="logo.svg" alt="Hushful" height="36">
+<h1>Living with tinnitus?</h1>
+<p class="lead">Hushful is a free app with gentle tools to help.</p>
+<ul>
+<li>Calming sounds for sleep, calm and focus, including one tuned to your own tinnitus</li>
+<li>A ten-second daily check-in, and a summary to share with your doctor</li>
+<li>An 8-week program of short lessons and exercises, built on techniques from cognitive behavioural therapy. Week 1 is free.</li>
+</ul>
+<div class="qr">
+<img src="qr-leaflet.svg" alt="QR code for hushful.app/get">
+<p>Scan to download for iPhone or Android, or visit <strong>hushful.app/get</strong></p>
+</div>
+<p>No account, no ads. What you enter stays on your phone.</p>
+<p>Suggested by: <span class="write-in">&nbsp;</span></p>
+<p class="small">Hushful is a wellness app, not a medical device. It doesn’t diagnose or treat tinnitus. See a doctor if your tinnitus changes suddenly, beats with your pulse, or comes with hearing loss, dizziness or weakness in your face.</p>
+</main>
+<footer>
+<a href="./">Home</a> · <a href="clinicians/">For clinicians</a> · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a> · <a href="mailto:support@hushful.app">support@hushful.app</a>
+</footer>
+</body>
+</html>

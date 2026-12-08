@@ -1,0 +1,20 @@
+# Hushful
+
+> Hushful is a tinnitus wellness app for iPhone and Android, free to download. It plays calming sounds made on the phone (brown, pink and white noise, ocean and soft rain), makes a sound tuned to your tinnitus pitch, keeps ten-second daily check-ins and a weekly Tinnitus and Hearing Survey, makes a PDF summary for a GP or audiologist, and has an 8-week program using techniques from cognitive behavioural therapy (CBT). It has no account, no ads and no tracking: what you enter stays on your phone. It is a wellness app, not a medical device.
+
+## Pages
+
+- [Home](https://hushful.app/): what the app does, with answers to common questions
+- [Get Hushful](https://hushful.app/get/): App Store and Google Play links
+- [For clinicians](https://hushful.app/clinicians/): what the app offers and isn't, the summary a patient may bring, privacy, cost and sources
+- [Buy the full program](https://hushful.app/buy.html): weeks 2 to 8 as one payment on the web
+- [Privacy policy](https://hushful.app/privacy.html)
+- [Terms of use](https://hushful.app/terms.html)
+
+## Key facts
+
+- Platforms: iPhone and iPad with iOS 15 or later; Android phones and tablets with Android 7 or later. The iPhone and iPad home-screen widget needs iOS 17 or later.
+- Price: free to download. The sounds, pitch finder, check-ins, charts, doctor summary and week 1 of the program are free; weeks 2 to 8 are a one-time purchase, with no subscription.
+- Works offline. The only network use is buying the full program.
+- "Your sound" is pink noise with a one-octave gap around the user's matched pitch (the notched-sound approach). Evidence for notched sound is limited and mixed, so the app offers it as a comfortable sound, not a treatment.
+- Support: support@hushful.app

@@ -1,0 +1,40 @@
+/* Figtree, as in the app. home.css has the same faces and colours. */
+@font-face { font-family: Figtree; font-weight: 400; font-display: swap; src: url("fonts/Figtree-Regular.ttf") format("truetype"); }
+@font-face { font-family: Figtree; font-weight: 600; font-display: swap; src: url("fonts/Figtree-SemiBold.ttf") format("truetype"); }
+@font-face { font-family: Figtree; font-weight: 700; font-display: swap; src: url("fonts/Figtree-Bold.ttf") format("truetype"); }
+:root {
+  --bg: #f4f5f5; --card: #ffffff; --ink: #1b1b1b; --muted: #5e6266;
+  --line: #e7e7e8; --sky: #98e2f4;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1b1b1b; --card: #262626; --ink: #fcfcfc; --muted: #a3a6a8; --line: #323232; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 0 16px; background: var(--bg); color: var(--ink);
+  font: 17px/1.55 Figtree, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+header, main, footer { max-width: 680px; margin: 0 auto; }
+header { padding: 24px 4px 0; }
+.brand { display: inline-block; }
+.brand img { display: block; height: 28px; width: auto; }
+main {
+  margin-top: 16px; padding: 28px 24px; background: var(--card);
+  border: 1px solid var(--line); border-radius: 28px;
+}
+h1 { margin: 0 0 8px; font-size: 30px; line-height: 1.2; }
+h2 { margin: 28px 0 6px; font-size: 19px; }
+p, ul, ol { margin: 0 0 12px; }
+.lead { font-size: 20px; }
+.muted { color: var(--muted); }
+/* Ink-coloured links with a sky underline: full text contrast in both themes. */
+a { color: var(--ink); text-decoration-color: var(--sky); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+/* The one call to action: ink on sky, as in the app. */
+.button {
+  display: inline-block; padding: 14px 24px; border-radius: 999px;
+  background: var(--sky); color: #1b1b1b; font-weight: 600; text-decoration: none;
+}
+.stores { display: flex; flex-wrap: wrap; gap: 12px; }
+.button.soon { background: var(--line); color: var(--muted); }
+footer { padding: 16px 0 40px; color: var(--muted); font-size: 15px; text-align: center; }

@@ -1,0 +1,6 @@
+# Every crawler may read the whole site, including search engines and the
+# crawlers behind AI search and assistants. There is nothing private here.
+User-agent: *
+Allow: /
+
+Sitemap: https://hushful.app/sitemap.xml
